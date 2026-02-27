@@ -1,0 +1,4 @@
+Annotation notes
+- Keep YOLO labels in normalized format (x_center y_center width height class_index)
+- Ensure image and label filenames match (e.g., IMG_001.jpg ↔ IMG_001.txt)
+- Update class_names.txt to match dataset classes exactly

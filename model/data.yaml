@@ -1,0 +1,15 @@
+# Base dataset config for YOLO. Paths are relative to this file.
+# Names will be auto-filled from ../annotations/class_names.txt by train.py.
+
+train: ../dataset/train/images
+val: ../dataset/val/images
+test: ../dataset/test/images
+
+nc: 4
+
+names:
+  - open_circuit
+  - short_circuit
+  - mouse_bite
+  - missing_hole
+  

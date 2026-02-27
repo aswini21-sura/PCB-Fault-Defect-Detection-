@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 3
+names: ['missing hole', 'mouse bite', 'open circuit']
+
+roboflow:
+  workspace: pcbfault-frnkj
+  project: pcb-fault-detection-v3uqu
+  version: 1
+  license: Public Domain
+  url: https://universe.roboflow.com/pcbfault-frnkj/pcb-fault-detection-v3uqu/dataset/1

@@ -1,0 +1,6 @@
+# One class name per line. Example:
+missing_hole
+mouse_bite
+open_circuit
+short
+
